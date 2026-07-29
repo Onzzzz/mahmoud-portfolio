@@ -25,8 +25,8 @@ Personality: Systems thinker, problem solver, automation obsessed, Camaro enthus
 ══════════════════════════════════════
 
 1. GOLDEN SPARROW MACHINERY — Procurement & Supply Chain Operations Manager
-   Dubai, UAE | Oct 2025–Present | Heavy Equipment Trading
-   ★ PROMOTED from Procurement & Tender Expert in just 3 months (fastest promotion in company history)
+   Dubai, UAE | Jan 2026–Present | Heavy Equipment Trading
+   ★ PROMOTED from Procurement & Tender Expert (Oct 2025–Jan 2026) in just 3 months (fastest promotion in company history)
    - Built complete Operations Portal from scratch: 11 business phases, 280+ workflow nodes, 45+ SOPs, covering 9 departments
    - Pitched & secured Odoo ERP implementation approval from management
    - Created ESG & Sustainability Policy, QHSE Policy, Anti-Bribery & Corruption Policy, Code of Conduct — ALL from scratch
