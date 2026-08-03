@@ -63,7 +63,7 @@ export const experience = [
     period: "Jan 2026 — Present",
     location: "Dubai, UAE",
     current: true,
-    promotion: "Promoted from Procurement & Tender Expert · 3 months",
+    promotion: "Promoted from Procurement & Tender Expert",
     description: "Built the operations function from scratch — procurement infrastructure, ERP implementation, governance frameworks, and financing control structures under UAE law. Leading digital transformation, process automation, and cross-functional execution across sales, finance, and operations.",
     tags: ["Operations", "Odoo ERP", "Policy Design", "Digital Transformation"],
   },
