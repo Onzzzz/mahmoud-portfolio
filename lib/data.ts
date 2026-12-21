@@ -1,6 +1,6 @@
 // ============================================================
 // Mahmoud Abdallah — Portfolio Data
-// Source: CV (March 2026) — reviewed and accurate
+// Source: CV (December 2026) — reviewed and accurate
 // ============================================================
 
 export const personal = {
@@ -64,8 +64,8 @@ export const experience = [
     location: "Dubai, UAE",
     current: true,
     promotion: "Promoted from Procurement & Tender Expert",
-    description: "Built the operations function from scratch — procurement infrastructure, ERP implementation, governance frameworks, and financing control structures under UAE law. Leading digital transformation, process automation, and cross-functional execution across sales, finance, and operations.",
-    tags: ["Operations", "Odoo ERP", "Policy Design", "Digital Transformation"],
+    description: "Leading procurement, supply chain, and operations across the UAE and Oman, including the company-wide Odoo ERP rollout, credit control, and company policies.",
+    tags: ["Operations", "Odoo ERP", "Credit Control", "Digital Transformation"],
   },
   {
     role: "Procurement & Tender Expert",
@@ -75,7 +75,7 @@ export const experience = [
     period: "Oct 2025 — Jan 2026",
     location: "Dubai, UAE",
     current: false,
-    description: "Built the procurement and tendering function from zero — sourcing workflows, supplier evaluation, and bid governance for heavy equipment and access platforms. Established compliance, HSE and anti-bribery frameworks, and led go/no-go decisions on public and private tenders across the UAE and KSA.",
+    description: "Set up the procurement and tendering function for heavy equipment and access platforms, including supplier evaluation, bid governance, and compliance policies.",
     tags: ["Procurement", "Tendering", "Supplier Evaluation", "Compliance"],
   },
   {
@@ -583,11 +583,11 @@ export const projects = [
     title: "Operations Portal",
     company: "Golden Sparrow Machinery",
     category: "Operations & Systems" as const,
-    description: "Built a comprehensive digital operations backbone from scratch — 11 business workflow phases covering Lead Capture to HR Hiring, with 280+ documented workflow nodes and 45+ standard operating procedures. Successfully pitched Odoo ERP implementation to automate all documented processes.",
+    description: "Built a comprehensive digital operations backbone: 11 business workflow phases covering Lead Capture to HR Hiring, with 280+ documented workflow nodes and 45+ standard operating procedures. Successfully pitched Odoo ERP implementation to automate all documented processes.",
     highlights: [
       "11 business workflow phases from Lead Capture to HR",
       "280+ documented workflow nodes across 9 departments",
-      "45+ standard operating procedures created from scratch",
+      "45+ standard operating procedures",
     ],
     tools: ["Process Design", "SOPs", "Odoo ERP", "Workflows", "Governance"],
     featured: true,
@@ -616,7 +616,7 @@ export const projects = [
     title: "ESG & Compliance Suite",
     company: "Golden Sparrow Governance",
     category: "Operations & Systems" as const,
-    description: "Authored complete governance documentation from scratch — ESG & Sustainability Policy, Anti-Bribery & Corruption Policy, Credit Policy, Code of Conduct, and HSE framework. All aligned with UAE regulations and international standards.",
+    description: "Authored complete governance documentation: ESG & Sustainability Policy, Anti-Bribery & Corruption Policy, Credit Policy, Code of Conduct, and HSE framework. All aligned with UAE regulations and international standards.",
     highlights: [
       "Full ESG, Anti-Bribery, Credit, and HSE policy suite",
       "Aligned with UAE regulations and international standards",
@@ -629,15 +629,15 @@ export const projects = [
     stat: null as { value: string; label: string } | null,
   },
   {
-    title: "Odoo ERP — Business Lead",
+    title: "Odoo ERP Implementation",
     company: "Golden Sparrow Machinery",
     category: "Operations & Systems" as const,
-    description: "Led the business requirements and process design for Odoo Enterprise ERP — mapped all departmental workflows, defined system requirements, and managed the implementation with Odoo's technical team across procurement, inventory, sales, and operations.",
+    description: "Led the company-wide Odoo ERP rollout across sales, purchasing, warehouses, rental, credit, and HR, and trained staff to use it.",
     highlights: [
-      "Mapped end-to-end business processes across all departments",
-      "Defined system requirements and acceptance criteria for Odoo's implementation team",
+      "All departments working on one system",
+      "Staff trained through how-to videos and guides",
     ],
-    tools: ["Business Process Design", "Odoo ERP", "Requirements Documentation"],
+    tools: ["Odoo ERP", "Process Design", "Automation", "Training"],
     featured: false,
     image: null as string | null,
     video: null as string | null,
@@ -645,10 +645,26 @@ export const projects = [
     stat: null as { value: string; label: string } | null,
   },
   {
-    title: "Procurement Function — Built From Zero",
+    title: "Credit Control",
+    company: "Golden Sparrow Machinery",
+    category: "Operations & Systems" as const,
+    description: "Set up credit control for equipment sales across the UAE and Oman, including the credit policy, risk assessment, and approval process. Zero bounced cheques since launch.",
+    highlights: [
+      "Credit policy, risk assessment, and approval process",
+      "Zero bounced cheques since launch",
+    ],
+    tools: ["Credit Policy", "Risk Assessment", "Site Visits", "Governance"],
+    featured: false,
+    image: null as string | null,
+    video: null as string | null,
+    gallery: [] as string[],
+    stat: null as { value: string; label: string } | null,
+  },
+  {
+    title: "Procurement & Tendering Function",
     company: "Golden Sparrow Machinery",
     category: "Procurement & Tenders" as const,
-    description: "Built the entire procurement and tendering function from scratch — SOPs, approval matrices, supplier portals, and compliance governance across UAE, KSA, and Oman.",
+    description: "Set up the procurement and tendering function: SOPs, approval matrices, supplier portals, and compliance governance across UAE, KSA, and Oman.",
     highlights: [
       "Created all SOPs, policies, and governance documentation",
       "Designed a 4-layer legal framework for installment sales",
@@ -706,7 +722,7 @@ export const services = [
   {
     number: "01",
     title: "Procurement Function Setup",
-    description: "I build procurement departments from scratch — sourcing workflows, approval matrices, vendor databases, and compliance governance. Done it twice, for two different industries.",
+    description: "I set up procurement departments: sourcing workflows, approval matrices, vendor databases, and compliance governance. Done it twice, for two different industries.",
   },
   {
     number: "02",
@@ -721,12 +737,12 @@ export const services = [
   {
     number: "04",
     title: "ERP Implementation (Odoo)",
-    description: "Odoo Enterprise ERP setup — procurement, inventory, sales, and operations modules. Business requirements, gap analysis, and process design to go-live.",
+    description: "Odoo ERP rollout across sales, purchasing, inventory, credit, and HR, from process design to staff training.",
   },
   {
     number: "05",
     title: "Operations & Compliance Setup",
-    description: "SOPs, ESG policies, anti-bribery frameworks, credit policies, and governance documentation — all built from scratch and aligned with UAE regulations.",
+    description: "SOPs, ESG policies, anti-bribery frameworks, credit policies, and governance documentation aligned with UAE regulations.",
   },
 ] as const;
 

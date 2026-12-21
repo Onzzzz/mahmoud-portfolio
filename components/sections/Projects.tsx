@@ -55,9 +55,10 @@ const achievements = [
 ];
 
 const systemsBuilt = [
-  { number: "01", title: "Operations Portal", desc: "11 workflow phases, 280+ nodes, 45+ SOPs built from scratch" },
-  { number: "02", title: "Odoo ERP Implementation", desc: "Business-led ERP deployment across procurement, inventory, sales & operations" },
-  { number: "03", title: "Tender Monitoring System", desc: "AI-powered GCC government portal tracking with n8n automation" },
+  { number: "01", title: "Operations Portal", desc: "11 workflow phases, 280+ nodes, 45+ SOPs" },
+  { number: "02", title: "Odoo ERP Implementation", desc: "Company-wide rollout across sales, purchasing, warehouses, credit & HR" },
+  { number: "03", title: "Credit Control", desc: "Credit policy, risk assessment & approvals across the UAE and Oman" },
+  { number: "04", title: "Tender Monitoring System", desc: "AI-powered GCC government portal tracking with n8n automation" },
 ];
 
 // Card dimensions for the 2-row scroll
@@ -409,14 +410,14 @@ export function Projects() {
               Systems I Built
             </span>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px]" style={{ background: "var(--surface-border)" }}>
-              {[...systemsBuilt, { number: "04", title: "ESG & Compliance Suite", desc: "Full governance documentation — ESG, anti-bribery, credit policy, code of conduct, and HSE aligned with UAE regulations." }].map((item, i) => (
+              {[...systemsBuilt, { number: "05", title: "ESG & Compliance Suite", desc: "Full governance documentation — ESG, anti-bribery, credit policy, code of conduct, and HSE aligned with UAE regulations." }].map((item, i) => (
                 <motion.div
                   key={item.number}
                   initial={{ opacity: 0, y: 15 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: i * 0.08 }}
-                  className="p-5 md:p-6 transition-all duration-300 group cursor-pointer"
+                  className={`p-5 md:p-6 transition-all duration-300 group cursor-pointer${i === systemsBuilt.length ? " md:col-span-2" : ""}`}
                   style={{ background: "var(--bg-alt)" }}
                   onMouseEnter={(e) => { e.currentTarget.style.background = "var(--surface)"; }}
                   onMouseLeave={(e) => { e.currentTarget.style.background = "var(--bg-alt)"; }}
