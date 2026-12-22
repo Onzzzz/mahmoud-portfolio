@@ -69,11 +69,11 @@ export const KNOWLEDGE: KnowledgeBase = {
   americana: {
     en: {
       short: "P2P & Master Data Executive at Americana Foods (KFC, Pizza Hut) — enterprise-level across 20+ markets.",
-      detail: "At **Americana Foods** (FMCG — operates KFC, Pizza Hut, Hardee's across 20+ markets), Mahmoud served as **P2P & Master Data Executive** (Apr–Oct 2025) in Dubai.\n\n🍔 Managed procure-to-pay operations and master data governance across 20+ MENA markets.\n\n**Key responsibilities:**\n• Managed enterprise **Procure-to-Pay cycle** across 20+ markets\n• **Master data governance** & SKU harmonization\n• Worked with **Oracle ERP, Coupa S2C, Zoho, Laserfiche**\n• **Vendor lifecycle management** across the entire MENA region",
+      detail: "At **Americana Foods** (FMCG — operates KFC, Pizza Hut, Hardee's across 20+ markets), Mahmoud served as **P2P & Master Data Executive** (Apr–Oct 2025) in Dubai.\n\n🍔 Managed procure-to-pay operations and master data governance across 20+ MENA markets.\n\n**Key responsibilities:**\n• Managed enterprise **Procure-to-Pay cycle** across 20+ markets\n• **Master data governance** & SKU harmonization\n• Hands-on user of **Oracle ERP, Coupa, Zoho, Laserfiche**\n• **Vendor lifecycle management** across the entire MENA region",
     },
     ar: {
       short: "مسؤول P2P والبيانات الرئيسية في أمريكانا (KFC, Pizza Hut) — على مستوى المؤسسة في 20+ سوق.",
-      detail: "في **أمريكانا فودز** (FMCG — بتشغّل KFC وPizza Hut وHardee's في 20+ سوق)، أونز كان **مسؤول P2P والبيانات الرئيسية** (أبريل–أكتوبر 2025) في دبي.\n\n🍔 **المسؤوليات:**\n• إدارة دورة **الشراء حتى الدفع** عبر 20+ سوق\n• حوكمة **البيانات الرئيسية** وتوحيد الـ SKUs\n• اشتغل على **Oracle ERP, Coupa S2C, Zoho, Laserfiche**\n• إدارة **دورة حياة الموردين** عبر منطقة MENA بالكامل",
+      detail: "في **أمريكانا فودز** (FMCG — بتشغّل KFC وPizza Hut وHardee's في 20+ سوق)، أونز كان **مسؤول P2P والبيانات الرئيسية** (أبريل–أكتوبر 2025) في دبي.\n\n🍔 **المسؤوليات:**\n• إدارة دورة **الشراء حتى الدفع** عبر 20+ سوق\n• حوكمة **البيانات الرئيسية** وتوحيد الـ SKUs\n• مستخدم فعلي لـ **Oracle ERP, Coupa, Zoho, Laserfiche**\n• إدارة **دورة حياة الموردين** عبر منطقة MENA بالكامل",
     },
   },
 
@@ -105,11 +105,11 @@ export const KNOWLEDGE: KnowledgeBase = {
   skills: {
     en: {
       short: "Deep expertise in Procurement, Tenders, ERP, Supply Chain, Negotiation, and Automation.",
-      detail: "Mahmoud has a **powerful skill set** spanning procurement, operations, and tech ⚡:\n\n📊 **Core Skills:**\n• Procurement — deep expertise | Tenders — deep expertise | ERP Systems — proficient\n• Supply Chain — experienced | Negotiation — proficient | Automation — experienced\n\n🛠️ **Tools:** Oracle, SAP, Odoo, Coupa, n8n, Python, Power BI, Excel, AI Tools (Claude, ChatGPT, Copilot)\n\n🏛️ **Government Portals:** eSupply, Etimad, SABER, ICV, Tejari, Ariba\n\n📋 **Documentation:** Mermaid Diagrams, Advanced Excel, Process Mapping, SOP Design\n\n🌍 **Soft Skills:** Cross-cultural communication (3 countries), team leadership, stakeholder management",
+      detail: "Mahmoud has a **powerful skill set** spanning procurement, operations, and tech ⚡:\n\n📊 **Core Skills:**\n• Procurement — deep expertise | Tenders — deep expertise | ERP Systems — proficient\n• Supply Chain — experienced | Negotiation — proficient | Automation — experienced\n\n🛠️ **Tools:** Odoo, Oracle, Coupa, n8n, Python, Power BI, Excel, AI Tools (Claude, ChatGPT, Copilot)\n\n🏛️ **Government Portals:** eSupply, Etimad, SABER, ICV, Tejari, Ariba\n\n📋 **Documentation:** Mermaid Diagrams, Advanced Excel, Process Mapping, SOP Design\n\n🌍 **Soft Skills:** Cross-cultural communication (3 countries), team leadership, stakeholder management",
     },
     ar: {
       short: "خبرة عميقة في المشتريات، المناقصات، ERP، سلسلة التوريد، التفاوض، والأتمتة.",
-      detail: "أونز عنده **مجموعة مهارات قوية** في المشتريات والعمليات والتكنولوجيا ⚡:\n\n📊 **المهارات الأساسية:**\n• مشتريات — خبرة عميقة | مناقصات — خبرة عميقة | أنظمة ERP — متمكن\n• سلسلة توريد — خبرة واسعة | تفاوض — متمكن | أتمتة — خبرة واسعة\n\n🛠️ **الأدوات:** Oracle, SAP, Odoo, Coupa, n8n, Python, Power BI, Excel, أدوات ذكاء اصطناعي\n\n🏛️ **بوابات حكومية:** eSupply, إعتماد, سابر, ICV, تجاري, Ariba\n\n📋 **التوثيق:** مخططات Mermaid, Excel متقدم, تخطيط عمليات, تصميم SOPs\n\n🌍 **مهارات شخصية:** تواصل بين ثقافات (3 دول)، قيادة فرق، إدارة أصحاب مصلحة",
+      detail: "أونز عنده **مجموعة مهارات قوية** في المشتريات والعمليات والتكنولوجيا ⚡:\n\n📊 **المهارات الأساسية:**\n• مشتريات — خبرة عميقة | مناقصات — خبرة عميقة | أنظمة ERP — متمكن\n• سلسلة توريد — خبرة واسعة | تفاوض — متمكن | أتمتة — خبرة واسعة\n\n🛠️ **الأدوات:** Odoo, Oracle, Coupa, n8n, Python, Power BI, Excel, أدوات ذكاء اصطناعي\n\n🏛️ **بوابات حكومية:** eSupply, إعتماد, سابر, ICV, تجاري, Ariba\n\n📋 **التوثيق:** مخططات Mermaid, Excel متقدم, تخطيط عمليات, تصميم SOPs\n\n🌍 **مهارات شخصية:** تواصل بين ثقافات (3 دول)، قيادة فرق، إدارة أصحاب مصلحة",
     },
   },
 
@@ -152,12 +152,12 @@ export const KNOWLEDGE: KnowledgeBase = {
   // ═══ ERP ═══
   erp: {
     en: {
-      short: "Multi-ERP experience — Oracle, SAP, Odoo (deep expertise), plus Coupa, Zoho, Laserfiche.",
-      detail: "Mahmoud has hands-on experience with **multiple ERP platforms** 💻:\n\n🔵 **Oracle** — Enterprise P2P at Americana Foods (20+ markets)\n🟢 **Odoo** — Pitched and led the company-wide rollout at Golden Sparrow + Odoo purchasing at Hafa Trading\n🔴 **SAP** — Knowledge from enterprise procurement contexts\n🟡 **Coupa** — Source-to-Contract at Americana Foods\n📁 **Zoho & Laserfiche** — Document management & CRM\n\n**Government Portals:** eSupply Dubai, Etimad, SABER, ICV Portal, Tejari, Ariba, Jaggaer\n\nHis strongest ERP platform is **Odoo** (deep expertise), followed by **Oracle** (proficient) and **SAP** (experienced).\n\nHe believes in *\"process first, technology second\"* — document your workflows before configuring any ERP.",
+      short: "Led a company-wide Odoo implementation, and a hands-on user of Oracle, Coupa, Zoho, and Laserfiche.",
+      detail: "Mahmoud has hands-on experience with **multiple ERP platforms** 💻:\n\n🔵 **Oracle** — Hands-on user for enterprise P2P at Americana Foods (20+ markets)\n🟢 **Odoo** — Pitched and led the company-wide rollout at Golden Sparrow + Odoo purchasing at Hafa Trading\n🟡 **Coupa** — Hands-on user at Americana Foods\n📁 **Zoho & Laserfiche** — Document management & CRM\n\n**Government Portals:** eSupply Dubai, Etimad, SABER, ICV Portal, Tejari, Ariba, Jaggaer\n\nHis strongest ERP platform is **Odoo**, the one he implemented company-wide.\n\nHe believes in *\"process first, technology second\"* — document your workflows before configuring any ERP.",
     },
     ar: {
-      short: "خبرة متعددة في ERP — Oracle، SAP، Odoo (خبرة عميقة)، وكمان Coupa وZoho.",
-      detail: "أونز عنده خبرة عملية مع **عدة أنظمة ERP** 💻:\n\n🔵 **Oracle** — P2P على مستوى المؤسسة في أمريكانا (20+ سوق)\n🟢 **Odoo** — قدّمه وقاد تطبيقه على الشركة كلها في جولدن سبارو + وحدة المشتريات في هافا\n🔴 **SAP** — معرفة من سياقات المشتريات المؤسسية\n🟡 **Coupa** — Source-to-Contract في أمريكانا\n📁 **Zoho & Laserfiche** — إدارة مستندات و CRM\n\n**بوابات حكومية:** eSupply Dubai, إعتماد, سابر, ICV, تجاري, Ariba, Jaggaer\n\nأقوى نظام عنده **Odoo** (خبرة عميقة)، يليه **Oracle** (متمكن) و**SAP** (خبرة واسعة).\n\nفلسفته: *\"العملية الأول، التكنولوجيا بعدين\"* — وثّق سير العمل قبل ما تضبط أي ERP.",
+      short: "قاد تطبيق Odoo على الشركة كلها، ومستخدم فعلي لـ Oracle وCoupa وZoho.",
+      detail: "أونز عنده خبرة عملية مع **عدة أنظمة ERP** 💻:\n\n🔵 **Oracle** — مستخدم فعلي في دورة P2P في أمريكانا (20+ سوق)\n🟢 **Odoo** — قدّمه وقاد تطبيقه على الشركة كلها في جولدن سبارو + وحدة المشتريات في هافا\n🟡 **Coupa** — مستخدم فعلي في أمريكانا\n📁 **Zoho & Laserfiche** — إدارة مستندات و CRM\n\n**بوابات حكومية:** eSupply Dubai, إعتماد, سابر, ICV, تجاري, Ariba, Jaggaer\n\nأقوى نظام عنده **Odoo**، وهو اللي قاد تطبيقه على الشركة كلها.\n\nفلسفته: *\"العملية الأول، التكنولوجيا بعدين\"* — وثّق سير العمل قبل ما تضبط أي ERP.",
     },
   },
 
@@ -225,11 +225,11 @@ export const KNOWLEDGE: KnowledgeBase = {
   services: {
     en: {
       short: "4 core strengths: ERP Implementation, Procurement Infrastructure, Process Automation, Tender Management. 💼",
-      detail: "Mahmoud brings **4 core strengths** to any organization 💼:\n\n**01. ERP Implementation**\nEnd-to-end Oracle, SAP & Odoo deployment — from gap analysis to go-live. Configured procurement, inventory, and P2P modules across multiple industries.\n\n**02. Procurement Infrastructure**\nBuilds complete department frameworks — policies, SOPs, workflows, vendor management systems, and compliance documentation.\n\n**03. Process Automation**\nn8n workflows, AI-powered monitoring, and digital transformation. Turns manual tasks into automated, scalable systems.\n\n**04. Tender Management**\nPortal registration, compliance documentation, strategic bidding, and end-to-end tender lifecycle management across GCC markets.\n\n📩 Interested in hiring? Use the **contact form** on this site or reach out directly!",
+      detail: "Mahmoud brings **4 core strengths** to any organization 💼:\n\n**01. ERP Implementation (Odoo)**\nCompany-wide Odoo rollout across sales, purchasing, warehouses, rental, credit, HR, and payroll — from process design to staff training.\n\n**02. Procurement Infrastructure**\nBuilds complete department frameworks — policies, SOPs, workflows, vendor management systems, and compliance documentation.\n\n**03. Process Automation**\nn8n workflows, AI-powered monitoring, and digital transformation. Turns manual tasks into automated, scalable systems.\n\n**04. Tender Management**\nPortal registration, compliance documentation, strategic bidding, and end-to-end tender lifecycle management across GCC markets.\n\n📩 Interested in hiring? Use the **contact form** on this site or reach out directly!",
     },
     ar: {
       short: "4 نقاط قوة: تطبيق ERP، بنية مشتريات، أتمتة عمليات، إدارة مناقصات. 💼",
-      detail: "أونز بيجيب **4 نقاط قوة أساسية** لأي مؤسسة 💼:\n\n**01. تطبيق أنظمة ERP**\nOracle, SAP & Odoo من التحليل للتشغيل.\n\n**02. بنية تحتية للمشتريات**\nبناء إطار كامل — سياسات، SOPs، workflows، إدارة موردين.\n\n**03. أتمتة العمليات**\nn8n workflows، مراقبة بالذكاء الاصطناعي، تحول رقمي.\n\n**04. إدارة المناقصات**\nتسجيل بوابات، توثيق، عطاءات استراتيجية عبر أسواق الخليج.\n\n📩 مهتم بالتوظيف؟ استخدم **نموذج التواصل** في الموقع أو تواصل مباشرة!",
+      detail: "أونز بيجيب **4 نقاط قوة أساسية** لأي مؤسسة 💼:\n\n**01. تطبيق Odoo ERP**\nتطبيق على الشركة كلها، من تصميم العمليات لتدريب الموظفين.\n\n**02. بنية تحتية للمشتريات**\nبناء إطار كامل — سياسات، SOPs، workflows، إدارة موردين.\n\n**03. أتمتة العمليات**\nn8n workflows، مراقبة بالذكاء الاصطناعي، تحول رقمي.\n\n**04. إدارة المناقصات**\nتسجيل بوابات، توثيق، عطاءات استراتيجية عبر أسواق الخليج.\n\n📩 مهتم بالتوظيف؟ استخدم **نموذج التواصل** في الموقع أو تواصل مباشرة!",
     },
   },
 
